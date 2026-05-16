@@ -1,0 +1,22 @@
+export enum JobStatus {
+  PENDING = 'PENDING',
+  SCRAPING = 'SCRAPING',
+  AI_ANALYZING = 'AI_ANALYZING',
+  GENERATING_PDF = 'GENERATING_PDF',
+  SENDING_EMAIL = 'SENDING_EMAIL',
+  COMPLETED = 'COMPLETED',
+  FAILED = 'FAILED',
+}
+
+export enum ReportStatus {
+  GENERATING = 'GENERATING',
+  READY = 'READY',
+  ERROR = 'ERROR',
+}
+
+export enum EmailStatus {
+  QUEUED = 'QUEUED',
+  SENT = 'SENT',
+  BOUNCED = 'BOUNCED',
+  FAILED = 'FAILED',
+}
